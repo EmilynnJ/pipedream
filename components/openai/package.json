@@ -17,7 +17,7 @@
     "@pipedream/platform": "^3.1.0",
     "bottleneck": "^2.19.5",
     "file-type": "^21.0.0",
-    "form-data": "^4.0.0",
+    "form-data": "^4.0.4",
     "got": "^12.6.0",
     "openai": "^4.77.0"
   },
